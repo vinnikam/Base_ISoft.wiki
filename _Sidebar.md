@@ -5,7 +5,7 @@
 * Firma de contrato
 ----
 ##### Diseño
-* Firma de contrato
+* [Diagrama de Clases](Diagrama_clases)
 ----
 ##### Construcción
 * Firma de contrato
