@@ -1,7 +1,18 @@
-Planeación
+##### Planeación
 * Firma de contrato
-Análisis
-Diseño
-Construcción
-Pruebas
-Implantación
+----
+##### Análisis
+* Firma de contrato
+----
+##### Diseño
+* Firma de contrato
+----
+##### Construcción
+* Firma de contrato
+----
+##### Pruebas
+* Firma de contrato
+----
+##### Implantación
+* Firma de contrato
+----
